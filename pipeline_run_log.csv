@@ -1,0 +1,5 @@
+log_id,batch_name,started_at,ended_at,rows_read,rows_loaded,rows_rejected,status
+1,orders_batch_1,2026-08-18 09:13:53.144522,2026-08-18 09:13:53.321941,420,386,34,Success
+2,orders_batch_1,2026-08-18 09:13:53.330118,2026-08-18 09:13:53.564416,420,0,34,Success
+3,orders_batch_2,2026-08-18 09:13:53.580590,2026-08-18 09:13:54.171015,424,383,40,Success
+4,orders_batch_3,2026-08-18 09:13:54.185665,2026-08-18 09:13:54.574449,424,382,38,Success
